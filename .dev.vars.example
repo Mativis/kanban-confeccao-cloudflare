@@ -1,0 +1,20 @@
+# Este é o equivalente ao .env na Cloudflare.
+# Copie para .dev.vars (recomendado) ou .env; ambos funcionam no `npm run dev`
+# e no envio em lote para a Cloudflare (`npm run secrets:push`).
+# NUNCA commite o arquivo preenchido (ele está no .gitignore).
+
+# URL /exec do Apps Script do Visualfil Cloud (obrigatória em produção)
+APPS_SCRIPT_URL=https://script.google.com/macros/s/SEU_DEPLOY_ID/exec
+
+# Token de LEITURA do Cloud (VF_READ_TOKEN). Injetado no servidor; não vai ao navegador.
+APPS_SCRIPT_TOKEN=cole-o-valor-de-VF_READ_TOKEN-aqui
+
+# Barramento (Propriedade do Script do Cloud: VF_ADMIN_TOKEN)
+VF_ADMIN_TOKEN=
+
+# Admin do Kanban
+ADMIN_PASSWORD=troque-esta-senha-forte
+# Recomendado: segredo distinto da senha, para assinar o cookie de sessão
+ADMIN_SESSION_SECRET=
+# Opcional (padrão: admin)
+ADMIN_USER=
